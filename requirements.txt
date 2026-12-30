@@ -6,3 +6,5 @@ sqlparse==0.6.1
 tzdata==2026.6
 coverage==7.17.3
 flake8==7.5.0
+gunicorn
+whitenoise
